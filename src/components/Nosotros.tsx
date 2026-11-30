@@ -4,7 +4,7 @@ import { FaLinkedin } from 'react-icons/fa';
 
 
 import miguelAvatar from '../assets/avatar_1.jfif'; // Asegúrate de que la ruta sea correcta
-
+import giovannaAvatar from '../assets/avatar_2.jpg'; // Asegúrate de que la ruta sea correcta
 
 const Nosotros: React.FC = () => {
   return (
@@ -90,7 +90,7 @@ const Nosotros: React.FC = () => {
           <div className={NosotrosHome.devCard}>
             <div className={NosotrosHome.avatarWrapper}>
               <img 
-                src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200" 
+                src={giovannaAvatar} 
                 alt="Giovanna Nadales" 
                 className={NosotrosHome.avatar}
               />

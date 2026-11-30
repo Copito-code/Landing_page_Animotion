@@ -155,7 +155,10 @@ const PollSection: React.FC = () => {
               <span className={styles.loaderText}>// INICIALIZANDO INTERFAZ 3D...</span>
             </div>
           }>
-            <div className={inView ? styles.splineActive : styles.splinePassive}>
+            <div
+              className={inView ? styles.splineActive : styles.splinePassive}
+              style={{ transform: typeof window !== 'undefined' && window.innerWidth <= 480 ? 'translateX(0) scale(0.90)' : 'none' }}
+            >
               <Spline scene="https://prod.spline.design/NB-1ejJVTMQEcahh/scene.splinecode" />
             </div>
           </Suspense>

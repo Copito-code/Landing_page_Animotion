@@ -3,7 +3,7 @@ import NosotrosHome from '../css/css_components/nosotros.module.css';
 import { FaLinkedin } from 'react-icons/fa';
 
 
-import miguelAvatar from '../assets/avatar_1.jfif'; // Asegúrate de que la ruta sea correcta
+import miguelAvatar from '../assets/avatar_1.jpg'; // Asegúrate de que la ruta sea correcta
 import giovannaAvatar from '../assets/avatar_2.jpg'; // Asegúrate de que la ruta sea correcta
 
 const Nosotros: React.FC = () => {

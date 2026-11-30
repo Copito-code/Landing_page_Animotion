@@ -60,7 +60,7 @@ const Footer: React.FC = () => {
             </a> */}
 
 
-            <a href="TU_ENLACE_A_TIKTOK" target="_blank" rel="noopener noreferrer" className={FooterHome.socialIcon}>
+            <a href="https://www.tiktok.com/@animotion.grafico" target="_blank" rel="noopener noreferrer" className={FooterHome.socialIcon}>
               {/* Nota: Si no tienes el icono de TikTok importado, puedes usar FaTiktok de react-icons/fa */}
               <FaTiktok /> 
             </a>

@@ -184,7 +184,8 @@
 /* --- COLUMNA DE SPLINE (INTACTA) --- */
 .splineLoader {
   width: 100%;
-  height: 500px;
+  height: 100%;
+  min-height: 280px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -230,11 +231,14 @@
   display: flex;
   justify-content: center;
   align-items: center;
+  touch-action: pan-y; /* Permite hacer scroll vertical en el teléfono sin trabarte sobre el 3D */
 }
 
 .splineColumn canvas {
   width: 100% !important;
   height: 100% !important;
+  max-width: 100%;
+  object-fit: contain;
   outline: none;
 }
 
@@ -242,11 +246,17 @@
 @media (max-width: 968px) {
   .layoutContainer {
     grid-template-columns: 1fr;
+    justify-items: center;
     gap: 2rem;
   }
   .splineColumn {
-    height: 400px;
+    height: 380px;
     grid-row: 1;
+    overflow: hidden;
+  }
+  .splineColumn .splineActive {
+    transform: scale(0.82);
+    transform-origin: center center;
   }
   .manifestoTitle {
     font-size: 1.8rem;
@@ -254,6 +264,21 @@
 }
 
 @media (max-width: 480px) {
+  .pollSection {
+    padding: 4rem 1rem;
+  }
+  .splineColumn {
+    height: 620px;
+    max-width: 100%;
+    
+  }
+  .splineColumn .splineActive {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: translateX(-12px) scale(0.72); /* Ajusta -12px (izquierda) o +12px (derecha) */
+    transform-origin: center center;
+  }
   .controlPanel {
     padding: 1.5rem;
   }
